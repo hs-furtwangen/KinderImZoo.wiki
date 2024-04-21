@@ -4,3 +4,4 @@ Orcas:
  - verbingen die meiste Zeit mit der Beutesuche und Jagen
  - leben in der Regel in Freiheit länger als in Gefangenschaft
 
+Vidlink: https://www.youtube.com/watch?v=KfohQP7XY7U&t=1287s
